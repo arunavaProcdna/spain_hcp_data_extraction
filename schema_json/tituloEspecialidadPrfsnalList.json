@@ -1,0 +1,20 @@
+[
+    {
+        "especialidad": {
+            "codEspecialidad": null,
+            "denominacionEspecialidad": "Enfermero Especialista en Pediátrica"
+        },
+        "profesional": null,
+        "fechaObtencionEspecialidad": 1499205600000,
+        "unidadDocente": null,
+        "viaAcceso": null,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null
+    }
+]

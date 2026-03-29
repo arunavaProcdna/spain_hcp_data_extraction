@@ -1,0 +1,21 @@
+[
+    {
+        "especialidad": {
+            "codEspecialidad": null,
+            "denominacionEspecialidad": "Médico Especialista en Neurología"
+        },
+        "profesional": null,
+        "autoridadCompReconocimiento": null,
+        "fechaReconocimientoEspecialidad": 1732489200000,
+        "paisObtencion": null,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null,
+        "pais": null
+    }
+]

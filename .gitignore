@@ -1,0 +1,18 @@
+# Ignore virtual environment
+venv/
+.env/
+.venv/
+
+# Ignore JSON and CSV only in specific folders
+input_data/*.json
+input_data/*.csv
+
+output_data/*.json
+output_data/*.csv
+# Optional: ignore Python cache files
+__pycache__/
+*.pyc
+
+# Optional: ignore OS/system files
+.DS_Store
+Thumbs.db

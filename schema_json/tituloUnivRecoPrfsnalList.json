@@ -1,0 +1,22 @@
+[
+    {
+        "tituloUnivesitario": {
+            "especialidadsList": null,
+            "codTituloUniversitario": null,
+            "denominacionTituloUniv": "Graduado en Enfermería"
+        },
+        "profesional": null,
+        "fechaReconocimientoTituloUniv": 1478559600000,
+        "autoridadCompReconocimiento": null,
+        "paisObtencion": null,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null,
+        "pais": null
+    }
+]

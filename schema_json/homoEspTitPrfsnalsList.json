@@ -1,0 +1,21 @@
+[
+    {
+        "especialidad": {
+            "codEspecialidad": null,
+            "denominacionEspecialidad": "Médico Especialista en Obstetricia y Ginecología"
+        },
+        "profesional": null,
+        "autCompHomologacion": null,
+        "fechaHomologacion": 1102028400000,
+        "paisObtencion": null,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null,
+        "pais": null
+    }
+]

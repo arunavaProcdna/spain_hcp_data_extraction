@@ -1,0 +1,21 @@
+[
+    {
+        "profesional": null,
+        "tituloFpDto": {
+            "codTituloFp": null,
+            "denominacionTituloFp": "Laboratorio"
+        },
+        "autCompHomologacion": null,
+        "paisObtencionTituloNoUniv": null,
+        "fechaHomologaTituloNoUniv": 1062540000000,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null,
+        "pais": null
+    }
+]

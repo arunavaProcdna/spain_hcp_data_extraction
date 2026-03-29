@@ -1,0 +1,19 @@
+[
+    {
+        "tituloFpDto": {
+            "codTituloFp": null,
+            "denominacionTituloFp": "Imagen para el Diagnóstico y Medicina Nuclear"
+        },
+        "profesional": null,
+        "fechaObtencionTituloNoUniv": 1593554400000,
+        "centroFp": null,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null
+    }
+]

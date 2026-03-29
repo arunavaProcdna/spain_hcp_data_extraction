@@ -1,0 +1,22 @@
+[
+    {
+        "profesional": null,
+        "tituloUnivesitario": {
+            "especialidadsList": null,
+            "codTituloUniversitario": null,
+            "denominacionTituloUniv": "Licenciado en Medicina"
+        },
+        "autCompHomologacion": null,
+        "paisObtencion": null,
+        "fechaHomologacion": 1116972000000,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null,
+        "pais": null
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "tituloUnivesitario": {
+            "especialidadsList": null,
+            "codTituloUniversitario": null,
+            "denominacionTituloUniv": "Diplomado en Enfermería"
+        },
+        "profesional": null,
+        "fechaObtencionTituloUniv": 1308175200000,
+        "universidad": null,
+        "entidadRegistro": null,
+        "fechaRegistro": null,
+        "tituloPrevalente": 1,
+        "tipoUsuarioRegistro": null,
+        "descTipoUsuarioRegistro": null,
+        "descPrevalenciaTitulo": "SI",
+        "descOrigen": null,
+        "entidadCargaMasiva": null
+    }
+]
