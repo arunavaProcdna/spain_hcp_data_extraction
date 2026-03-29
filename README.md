@@ -92,7 +92,7 @@ Reads all 25 chunk files, cleans and deduplicates records, and writes the final 
 
 ---
 
-## ⚡ Quick Start (Full Command Sequence)
+##  Quick Start (Full Command Sequence)
 
 ```bash
 # 1. Go module setup
